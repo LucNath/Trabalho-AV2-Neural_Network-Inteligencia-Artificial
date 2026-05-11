@@ -96,7 +96,7 @@ O projeto gera automaticamente:
 
 ## 👨‍💻 Autor
 
-**Lucas Nathanael**
+**Lucas Nathan**
 - GitHub: [@LucNath](https://github.com/LucNath)
 
 ## 📚 Referências
